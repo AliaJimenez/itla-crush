@@ -1,0 +1,26 @@
+{
+  "name": "itla-crush-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API REST para declaraciones de amor entre ITLASIANOS",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "seed": "node --no-warnings --env-file-if-exists=.env scripts/seed.js",
+    "seed:chats": "node --no-warnings --env-file-if-exists=.env scripts/seed-chats.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "test": "node --test --no-warnings test/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "zod": "^4.6.5"
+  }
+}

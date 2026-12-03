@@ -1,0 +1,18 @@
+# Dependencias y compilados (también en backend/ y frontend/)
+node_modules/
+dist/
+
+# Secretos y base de datos local
+.env
+backend/data/
+
+# Sistema y editores
+desktop.ini
+Thumbs.db
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Configuración local de herramientas
+.claude/
